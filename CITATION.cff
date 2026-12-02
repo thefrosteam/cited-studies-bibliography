@@ -1,13 +1,15 @@
 cff-version: 1.2.0
 message: "Please cite the archived version of this dataset using the DOI below."
 type: dataset
-title: "Frosteam Cited Studies Bibliography: 182 Scientific References on Facial Cold Therapy, Facial Steam and Aromatherapy"
+title: "Frosteam Cited Studies Bibliography: 191 Scientific References on Facial Cold Therapy, Facial Steam and Aromatherapy"
 abstract: >-
-  Bibliography of the 182 scientific studies and scholarly references cited
-  in, or used as supporting references for, the Frosteam Journal and The
-  Science page on thefrosteam.com. The topics are facial cold therapy,
-  cold-water immersion and the diving reflex, facial steam and skin barrier
-  physiology, and aromatherapy.
+  Bibliography of the 191 scientific studies and scholarly references cited
+  in, or used as supporting references for, the Frosteam Journal, The Science
+  page and the Frosteam knowledge base on thefrosteam.com. The topics are
+  facial cold therapy, cold-water immersion and the diving reflex, facial
+  steam and skin barrier physiology, aromatherapy, skin science and
+  wellbeing. Each row gives the DOI, PMID, PMCID, Wikidata item, topics,
+  evidence class and study type.
 authors:
   - family-names: "Deraiche"
     given-names: "Ritchie"
@@ -15,14 +17,20 @@ authors:
     affiliation: "Frosteam (9527-3165 Québec inc.)"
 doi: "10.5281/zenodo.24144701"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24144701"
+    description: "Concept DOI (all versions, resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.24755282"
+    description: "Version 1.2"
   - type: url
     value: "https://www.wikidata.org/wiki/Q142176580"
     description: "Wikidata item for this bibliography"
-version: "1.0"
-date-released: "2026-11-11"
+version: "1.2"
+date-released: "2026-12-02"
 license: CC-BY-4.0
 repository-code: "https://github.com/thefrosteam/cited-studies-bibliography"
-url: "https://thefrosteam.com/pages/the-science"
+url: "https://thefrosteam.com/pages/scientific-references"
 keywords:
   - bibliography
   - cold therapy
@@ -32,4 +40,6 @@ keywords:
   - skin barrier
   - aromatherapy
   - facial contrast therapy
+  - skin science
+  - evidence classification
   - Frosteam
